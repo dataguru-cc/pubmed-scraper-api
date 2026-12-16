@@ -68,97 +68,167 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "pmid": "1234567890",
-  "title": "string",
-  "abstract": "string",
+  "pmid": "33301246",
+  "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine.",
+  "abstract": "BACKGROUND: Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection and the resulting coronavirus disease 2019 (Covid-19) have afflicted tens of millions of people in a worldwide pandemic. Safe and effective vaccines are needed urgently.\nMETHODS: In an ongoing multinational, placebo-controlled, observer-blinded, pivotal efficacy trial, we randomly assigned persons 16 years of age…",
   "abstract_sections": [
     {
-      "label": "string",
-      "text": "string"
+      "label": "BACKGROUND",
+      "text": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection and the resulting coronavirus disease 2019 (Covid-19) have afflicted tens of millions of people in a worldwide pandemic. Safe and effective vaccines are needed urgently."
+    },
+    {
+      "label": "METHODS",
+      "text": "In an ongoing multinational, placebo-controlled, observer-blinded, pivotal efficacy trial, we randomly assigned persons 16 years of age or older in a 1:1 ratio to receive two doses, 21 days apart, of either placebo or the BNT162b2 vaccine candidate (30 μg per dose). BNT162b2 is a lipid nanoparticle-formulated, nucleoside-modified RNA vaccine that encodes a prefusion stabilized, membrane-anchored…"
+    },
+    {
+      "label": "RESULTS",
+      "text": "A total of 43,548 participants underwent randomization, of whom 43,448 received injections: 21,720 with BNT162b2 and 21,728 with placebo. There were 8 cases of Covid-19 with onset at least 7 days after the second dose among participants assigned to receive BNT162b2 and 162 cases among those assigned to placebo; BNT162b2 was 95% effective in preventing Covid-19 (95% credible interval, 90.3 to…"
     }
   ],
-  "copyright": "string",
+  "copyright": "Copyright © 2020 Massachusetts Medical Society.",
   "authors": [
     {
-      "name": "string",
-      "last_name": "string",
-      "fore_name": "string",
-      "initials": "string",
-      "suffix": "string",
+      "name": "Fernando P Polack",
+      "last_name": "Polack",
+      "fore_name": "Fernando P",
+      "initials": "FP",
+      "suffix": "",
       "is_collective": false,
       "affiliations": [
-        "string"
+        "From Fundacion INFANT (F.P.P.) and iTrials-Hospital Militar Central (G.P.M.), Buenos Aires; State University of New York, Upstate Medical University, Syracuse (S.J.T.), and Vaccine Research and Development, Pfizer, Pearl River (J.A., A.G., K.A.S., K.K., W.V.K., D.C., P.R.D., K.U.J., W.C.G.) - both in New York; Vaccine Research and Development, Pfizer, Hurley, United Kingdom (N.K., S.L., R.B.)…"
       ],
-      "orcid": "1234567890"
+      "orcid": ""
+    },
+    {
+      "name": "Stephen J Thomas",
+      "last_name": "Thomas",
+      "fore_name": "Stephen J",
+      "initials": "SJ",
+      "suffix": "",
+      "is_collective": false,
+      "affiliations": [
+        "From Fundacion INFANT (F.P.P.) and iTrials-Hospital Militar Central (G.P.M.), Buenos Aires; State University of New York, Upstate Medical University, Syracuse (S.J.T.), and Vaccine Research and Development, Pfizer, Pearl River (J.A., A.G., K.A.S., K.K., W.V.K., D.C., P.R.D., K.U.J., W.C.G.) - both in New York; Vaccine Research and Development, Pfizer, Hurley, United Kingdom (N.K., S.L., R.B.)…"
+      ],
+      "orcid": ""
+    },
+    {
+      "name": "Robert W Frenck Jr",
+      "last_name": "Frenck",
+      "fore_name": "Robert W",
+      "initials": "RW",
+      "suffix": "Jr",
+      "is_collective": false,
+      "affiliations": [
+        "From Fundacion INFANT (F.P.P.) and iTrials-Hospital Militar Central (G.P.M.), Buenos Aires; State University of New York, Upstate Medical University, Syracuse (S.J.T.), and Vaccine Research and Development, Pfizer, Pearl River (J.A., A.G., K.A.S., K.K., W.V.K., D.C., P.R.D., K.U.J., W.C.G.) - both in New York; Vaccine Research and Development, Pfizer, Hurley, United Kingdom (N.K., S.L., R.B.)…"
+      ],
+      "orcid": ""
     }
   ],
   "journal": {
-    "title": "string",
-    "iso_abbreviation": "string",
-    "medline_abbreviation": "string",
-    "issn_print": "string",
-    "issn_electronic": "string",
-    "country": "string",
-    "nlm_id": "1234567890"
+    "title": "The New England journal of medicine",
+    "iso_abbreviation": "N Engl J Med",
+    "medline_abbreviation": "N Engl J Med",
+    "issn_print": "",
+    "issn_electronic": "1533-4406",
+    "country": "United States",
+    "nlm_id": "0255562"
   },
-  "volume": "string",
-  "issue": "string",
-  "pages": "string",
-  "pub_date": "2026-01-01T12:00:00Z",
-  "pub_date_iso": "string",
-  "year": 0,
-  "electronic_pub_date": "2026-01-01T12:00:00Z",
-  "doi": "string",
-  "pmcid": "1234567890",
-  "pii": "string",
+  "volume": "383",
+  "issue": "27",
+  "pages": "2603-2615",
+  "pub_date": "2020 Dec 31",
+  "pub_date_iso": "2020-12-31",
+  "year": 2020,
+  "electronic_pub_date": "2020-12-10",
+  "doi": "10.1056/NEJMoa2034577",
+  "pmcid": "PMC7745181",
+  "pii": "NEJMoa2034577",
   "publication_types": [
-    "string"
+    "Clinical Trial, Phase II",
+    "Clinical Trial, Phase III",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial"
   ],
   "language": [
-    "string"
+    "eng"
   ],
-  "keywords": [
-    "string"
-  ],
+  "keywords": [],
   "mesh_terms": [
     {
-      "descriptor": "string",
-      "ui": "string",
+      "descriptor": "COVID-19",
+      "ui": "D000086382",
+      "major_topic": true,
+      "qualifiers": [
+        "immunology",
+        "prevention & control"
+      ]
+    },
+    {
+      "descriptor": "COVID-19 Vaccines",
+      "ui": "D000086663",
+      "major_topic": true,
+      "qualifiers": [
+        "administration & dosage",
+        "adverse effects",
+        "immunology"
+      ]
+    },
+    {
+      "descriptor": "Fatigue",
+      "ui": "D005221",
       "major_topic": false,
       "qualifiers": [
-        "string"
+        "etiology"
       ]
     }
   ],
   "chemicals": [
-    "string"
+    "BNT162 Vaccine",
+    "COVID-19 Vaccines",
+    "Vaccines, Synthetic",
+    "mRNA Vaccines"
   ],
-  "grants": [
-    {
-      "grant_id": "1234567890",
-      "agency": "string",
-      "country": "string"
-    }
-  ],
-  "publication_status": "string",
-  "history": {},
+  "grants": [],
+  "publication_status": "ppublish",
+  "history": {
+    "pubmed": "2020-12-11",
+    "medline": "2021-01-13",
+    "entrez": "2020-12-10",
+    "pmc-release": "2020-12-17"
+  },
   "references": [
     {
-      "citation": "string",
-      "pmid": "1234567890",
-      "doi": "string",
-      "pmcid": "1234567890"
+      "citation": "Walsh EE, Frenck RW Jr, Falsey AR, et al. Safety and immunogenicity of two RNA-based Covid-19 vaccine candidates. N Engl J Med. DOI: 10.1056/NEJMoa2027906.",
+      "pmid": "33053279",
+      "doi": "10.1056/NEJMoa2027906",
+      "pmcid": "PMC7583697"
+    },
+    {
+      "citation": "Pardi N, Tuyishime S, Muramatsu H, et al. Expression kinetics of nucleoside-modified mRNA delivered in lipid nanoparticles to mice by various routes. J Control Release 2015;217:345-351.",
+      "pmid": "26264835",
+      "doi": "",
+      "pmcid": "PMC4624045"
+    },
+    {
+      "citation": "Karikó K, Muramatsu H, Welsh FA, et al. Incorporation of pseudouridine into mRNA yields superior nonimmunogenic vector with increased translational capacity and biological stability. Mol Ther 2008;16:1833-1840.",
+      "pmid": "18797453",
+      "doi": "",
+      "pmcid": "PMC2775451"
     }
   ],
-  "references_count": 0,
-  "cited_by_count": 0,
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33301246/",
+  "doi_url": "https://doi.org/10.1056/NEJMoa2034577",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7745181/",
+  "cited_by_count": 9193,
   "cited_by": [
-    "string"
+    "43086234",
+    "43083828",
+    "43083802",
+    "43083782",
+    "43058094"
   ],
-  "url": "https://example.com/...",
-  "doi_url": "https://example.com/...",
-  "pmc_url": "https://example.com/...",
-  "error": "string",
+  "references_count": 13,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -206,45 +276,119 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "query_translation": "string",
+  "query": "crispr gene therapy",
+  "query_translation": "(\"clustered regularly interspaced short palindromic repeats\"[MeSH Terms] OR (\"clustered\"[All Fields] AND \"regularly\"[All Fields] AND \"interspaced\"[All Fields] AND \"short\"[All Fields] AND \"palindromic\"[All Fields] AND \"repeats\"[All Fields]) OR \"clustered regularly interspaced short palindromic repeats\"[All Fields] OR \"crispr\"[All Fields] OR \"crisprs\"[All Fields]) AND (\"genetic therapy\"[MeSH Terms]…",
   "sort": "relevance",
-  "page": 0,
-  "total_results": 0,
-  "returned_results": 0,
+  "page": 1,
+  "total_results": 11256,
+  "returned_results": 20,
   "results": [
     {
-      "pmid": "1234567890",
-      "title": "string",
-      "abstract": "string",
+      "pmid": "30697727",
+      "title": "CRISPR/Cas9 technology as a potent molecular tool for gene therapy.",
+      "abstract": "Clustered regularly interspaced short palindromic repeats/CRISPR-associated nuclease 9 (CRISPR-Cas9) is an RNA-guided gene editing tool which offers several advantageous characteristics in comparison with the conventional methods (e.g., zinc finger nucleases and transcription activator-like effector nucleases) such as cost-effectiveness, flexibility, and being easy-to-use. Despite some…",
       "authors": [
-        "string"
+        "Ansar Karimian",
+        "Khalil Azizian",
+        "Hadi Parsian",
+        "Sona Rafieian",
+        "Vahid Shafiei-Irannejad"
       ],
-      "journal": "string",
-      "journal_abbreviation": "string",
-      "volume": "string",
-      "issue": "string",
-      "pages": "string",
-      "pub_date": "2026-01-01T12:00:00Z",
-      "pub_date_iso": "string",
-      "year": 0,
-      "doi": "string",
-      "pmcid": "1234567890",
+      "journal": "Journal of cellular physiology",
+      "volume": "234",
+      "issue": "8",
+      "pages": "12267-12277",
+      "pub_date": "2019 Aug",
+      "pub_date_iso": "2019-08",
+      "year": 2019,
+      "doi": "10.1002/jcp.27972",
+      "pmcid": "PMC13484547",
       "publication_types": [
-        "string"
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't",
+        "Review"
       ],
       "language": [
-        "string"
+        "eng"
       ],
       "keywords": [
-        "string"
+        "CRISPR-Cas9",
+        "cancer treatment",
+        "gene therapy",
+        "genome editing"
       ],
-      "url": "https://example.com/...",
-      "doi_url": "https://example.com/...",
-      "pmc_url": "https://example.com/..."
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30697727/",
+      "doi_url": "https://doi.org/10.1002/jcp.27972",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13484547/",
+      "journal_abbreviation": "J Cell Physiol"
+    },
+    {
+      "pmid": "41366257",
+      "title": "Personalized CRISPR knock-in cytokine gene therapy to remodel the tumor microenvironment and enhance CAR T cell therapy in solid tumors.",
+      "abstract": "The immunosuppressive tumour microenvironment (TME) remains a central barrier to effective immunotherapy in solid tumours. We present a gene-therapeutic strategy that enables localized remodelling of the TME via tumour-intrinsic cytokine expression. Central to this approach is CancerPAM, a multi-omics bioinformatics pipeline that identifies and ranks patient-specific, tumour-exclusive CRISPR-Cas9…",
+      "authors": [
+        "Michael Launspach",
+        "Julia Macos",
+        "Shoaib Afzal",
+        "Janik Hohmann",
+        "Marc L Appis"
+      ],
+      "journal": "Nature communications",
+      "volume": "16",
+      "issue": "1",
+      "pages": "10987",
+      "pub_date": "2025 Dec 09",
+      "pub_date_iso": "2025-12-09",
+      "year": 2025,
+      "doi": "10.1038/s41467-025-67328-w",
+      "pmcid": "PMC12689812",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "language": [
+        "eng"
+      ],
+      "keywords": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41366257/",
+      "doi_url": "https://doi.org/10.1038/s41467-025-67328-w",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12689812/",
+      "journal_abbreviation": "Nat Commun"
+    },
+    {
+      "pmid": "40963013",
+      "title": "CRISPR activation for SCN2A-related neurodevelopmental disorders.",
+      "abstract": "Most neurodevelopmental disorders with single gene diagnoses act via haploinsufficiency, in which only one of the two gene copies is functional1. SCN2A haploinsufficiency is one of the most frequent causes of neurodevelopmental disorder, often presenting with autism spectrum disorder, intellectual disability and, in a subset of children, refractory epilepsy2. Here, using SCN2A haploinsufficiency…",
+      "authors": [
+        "Serena Tamura",
+        "Andrew D Nelson",
+        "Perry W E Spratt",
+        "Elizabeth C Hamada",
+        "Xujia Zhou"
+      ],
+      "journal": "Nature",
+      "volume": "646",
+      "issue": "8086",
+      "pages": "983-991",
+      "pub_date": "2025 Oct",
+      "pub_date_iso": "2025-10",
+      "year": 2025,
+      "doi": "10.1038/s41586-025-09522-w",
+      "pmcid": "PMC12581945",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "language": [
+        "eng"
+      ],
+      "keywords": [],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40963013/",
+      "doi_url": "https://doi.org/10.1038/s41586-025-09522-w",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12581945/",
+      "journal_abbreviation": "Nature"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
